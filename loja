@@ -1,0 +1,40 @@
+PK     †¶Ô\            
+   templates/PK     †¶Ô\                static/PK     †¶Ô\ðÅ ’¹   ¹      app.pyfrom flask import Flask, render_template
+app = Flask(__name__)
+
+@app.route('/')
+def home():
+    return render_template('index.html')
+
+if __name__ == '__main__':
+    app.run(debug=True)
+PK     †¶Ô\™k^»
+   
+      requirements.txtFlask==3.0.0
+PK     †¶Ô\^	<       templates/index.html<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<title>Loja Oficial Nossa Senhora de Lourdes</title>
+<link rel="stylesheet" href="/static/css/style.css">
+</head>
+<body>
+<h1>Loja Oficial da ParÃ³quia Nossa Senhora de Lourdes</h1>
+<p>Campos dos Goytacazes - RJ</p>
+<p>Pix: financeironslcampos@gmail.com</p>
+<h2>Produtos de Exemplo</h2>
+<ul>
+<li>BÃ­blia Sagrada EdiÃ§Ã£o de Bolso - R$ 15,00</li>
+<li>Caneca com VersÃ­culo BÃ­blico - R$ 18,00</li>
+<li>Camiseta FÃ© - R$ 29,90</li>
+</ul>
+</body>
+</html>PK     †¶Ô\            
+   static/css/PK     †¶Ô\ëÎ.5/   /      static/css/style.cssbody{font-family:Arial,sans-serif;margin:40px;}PK     †¶Ô\            
+          íA    templates/PK     †¶Ô\                       íA(   static/PK     †¶Ô\ðÅ ’¹   ¹              ¤M   app.pyPK     †¶Ô\™k^»
+   
+              ¤*  requirements.txtPK     †¶Ô\^	<               ¤e  templates/index.htmlPK     †¶Ô\            
+          íA›  static/css/PK     †¶Ô\ëÎ.5/   /              ¤Ä  static/css/style.cssPK        œ  %    
+
+
+
